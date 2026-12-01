@@ -690,22 +690,6 @@
 
     /* ===== ABOUT HOME (Lottery + Stats) ===== */
     .about-home-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; }
-    .lottery-wrap { background:#fff; border:1px solid var(--green-border); border-radius:24px; padding:36px 28px; display:flex; flex-direction:column; align-items:center; gap:18px; position:relative; overflow:hidden; }
-    .lottery-wrap::before { content:''; position:absolute; inset:0; background:linear-gradient(135deg,rgba(229,57,53,0.08) 0%,transparent 60%); pointer-events:none; }
-    .lottery-eyebrow { font-size:11px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--text-lighter); }
-    .lottery-window { width:100%; height:76px; overflow:hidden; position:relative; border-radius:14px; background:var(--green-light); border:1px solid rgba(229,57,53,0.2); }
-    .lottery-window::before,.lottery-window::after { content:''; position:absolute; left:0; right:0; height:22px; z-index:2; pointer-events:none; }
-    .lottery-window::before { top:0; background:linear-gradient(to bottom,var(--green-light),transparent); }
-    .lottery-window::after { bottom:0; background:linear-gradient(to top,var(--green-light),transparent); }
-    .lottery-reel { display:flex; flex-direction:column; transition:transform 0.6s cubic-bezier(0.68,-0.3,0.27,1.35); }
-    .lottery-item { height:76px; display:flex; align-items:center; justify-content:center; font-family:"Space Grotesk",sans-serif; font-size:20px; font-weight:700; color:var(--green-dark); letter-spacing:-0.2px; text-align:center; padding:0 12px; }
-    .lottery-dots { display:flex; gap:8px; }
-    .lottery-dot { width:7px; height:7px; border-radius:50%; background:rgba(0,0,0,0.12); transition:background 0.3s,transform 0.3s; }
-    .lottery-dot.ld-active { background:var(--green); transform:scale(1.3); }
-    .lottery-grid-mini { width:100%; display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:4px; }
-    .lottery-mini-box { background:rgba(0,0,0,0.02); border-radius:12px; padding:16px 12px; text-align:center; border:1px solid var(--green-border); }
-    .lottery-mini-num { font-family:'Space Grotesk',sans-serif; font-size:26px; font-weight:700; color:var(--green); line-height:1; }
-    .lottery-mini-lbl { font-size:11px; color:var(--text-muted); margin-top:4px; font-weight:500; }
 
     /* ===== COUNT-UP STATS ===== */
     .stats-row { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:60px; }
@@ -871,7 +855,6 @@
   ]
 }
 </script>
-  <link rel="stylesheet" href="assets/svc-flip.css">
 <link rel="stylesheet" href="assets/theme.css?v=3">
 <link rel="stylesheet" href="assets/audit-widget.css">
 <script>try{var _cwt=localStorage.getItem("cw-theme");if(_cwt)document.documentElement.setAttribute("data-theme",_cwt);}catch(e){}</script>
@@ -1050,777 +1033,83 @@
 </div>
 
 
-<!-- ===== SERVICES ===== -->
+<!-- ===== WHAT WE DO ===== -->
 <section id="services" style="padding:100px 0;background:var(--bg);">
   <div class="section-pad" style="max-width:1200px;margin:0 auto;padding:0 64px;">
-    <div class="reveal" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:56px;">
+    <div class="reveal" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:48px;">
       <div style="font-size:12px;font-weight:700;color:var(--green-dark);letter-spacing:2.5px;text-transform:uppercase;">What I Do</div>
       <h2 style="font-size:44px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">8 Specialties. One Growth Partner.</h2>
       <p style="font-size:16px;color:var(--text-muted);max-width:540px;line-height:1.75;">Every service is built around one goal: helping ecommerce businesses launch faster, rank higher, and sell more.</p>
     </div>
-    <p style="text-align:center;font-size:13px;color:var(--text-lighter);margin-bottom:28px;font-weight:500;">Click any card to see full details &amp; get started</p>
-    <div class="svc-grid services-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;">
 
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Website Design" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);">WB</div><h3>Website</h3></div>
-              <p>Custom websites across WordPress, Wix, Webflow &amp; more.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>Website</h3>
-            <p>End-to-end website builds across every major platform — fast, responsive, and built to convert.</p>
-            <ul><li>WordPress Development</li><li>Wix Website Design</li><li>Sports &amp; Niche Websites</li><li>Webflow Development</li><li>Website Migration</li><li>Landing Page Design</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('Website')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:44px;">
 
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Ecommerce" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);">EC</div><h3>Ecommerce</h3></div>
-              <p>Stores built to sell on Shopify, Etsy, Amazon &amp; beyond.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>Ecommerce</h3>
-            <p>Custom storefronts and marketplace setup across every major ecommerce platform.</p>
-            <ul><li>Shopify Store Setup</li><li>Etsy Store Setup</li><li>eBay Store Management</li><li>Amazon Storefront</li><li>BigCommerce Development</li><li>Product Research</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('Ecommerce')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">WB</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">Website</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">WordPress, Wix, Webflow &amp; custom builds.</p>
+      </a>
 
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Digital Marketing" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);">DM</div><h3>Digital Marketing</h3></div>
-              <p>Grow your audience across social, email &amp; TikTok.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>Digital Marketing</h3>
-            <p>Multi-channel marketing that builds your audience and keeps them engaged.</p>
-            <ul><li>Social Media Marketing</li><li>Email Marketing</li><li>Influencer Marketing</li><li>Content Marketing</li><li>TikTok Marketing</li><li>TikTok Shop Setup</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('Digital Marketing')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">EC</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">Ecommerce</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">Shopify, Etsy, Amazon &amp; marketplace setup.</p>
+      </a>
 
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Google Service" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);">GS</div><h3>Google Service</h3></div>
-              <p>Full Google ecosystem setup — analytics to business profile.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>Google Service</h3>
-            <p>Full setup and optimization across Google's entire business toolkit.</p>
-            <ul><li>GA4 (Google Analytics 4)</li><li>Google Tag Manager</li><li>Google Search Console</li><li>Google My Business</li><li>Google Merchant Center</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('Google Service')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">DM</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">Digital Marketing</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">Social, email &amp; TikTok growth.</p>
+      </a>
 
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Paid Ads" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);">PA</div><h3>Paid Ads</h3></div>
-              <p>Targeted ad campaigns that turn spend into sales.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>Paid Ads</h3>
-            <p>Data-driven ad campaigns across the platforms that matter most to your audience.</p>
-            <ul><li>Facebook Ads</li><li>Instagram Shopping &amp; Ads</li><li>Google Ads</li><li>TikTok Ads</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('Paid Ads')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">GS</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">Google Service</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">GA4, Search Console, Business Profile.</p>
+      </a>
 
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="SEO" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--green-dark);">SEO</div><h3>SEO</h3></div>
-              <p>Rank higher with SEO, SEM, AEO &amp; GEO strategy.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>SEO</h3>
-            <p>Modern search visibility — from classic SEO to the new generation of AI-driven search.</p>
-            <ul><li>SEO (Search Engine Optimization)</li><li>SEM (Search Engine Marketing)</li><li>AEO (Answer Engine Optimization)</li><li>GEO (Generative Engine Optimization)</li><li>Backlinking &amp; Link Building</li><li>Keyword Research</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('SEO')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">PA</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">Paid Ads</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">Facebook, Google &amp; TikTok campaigns.</p>
+      </a>
 
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Graphics" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);">GR</div><h3>Graphics</h3></div>
-              <p>Brand visuals that make your business look premium.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>Graphics</h3>
-            <p>Visual design that makes your brand look as good as it performs.</p>
-            <ul><li>Logo &amp; Brand Identity</li><li>Social Media Graphics</li><li>Ad Creatives &amp; Banners</li><li>Product Mockups</li><li>Print &amp; Packaging Design</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('Graphics')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="svc-flip-wrap reveal" onclick="toggleFlip(this)">
-        <div class="svc-flip-inner">
-          <div class="svc-flip-front">
-            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="AI Automations" onerror="this.style.display='none'">
-            <div class="svc-flip-front-body">
-              <div style="display:flex;align-items:center;gap:8px;"><div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);">AI</div><h3>AI Automations</h3></div>
-              <p>Smarter workflows — automate support, marketing &amp; operations.</p>
-              <span class="svc-flip-hint">Click to explore</span>
-            </div>
-          </div>
-          <div class="svc-flip-back">
-            <h3>AI Automations</h3>
-            <p>AI-powered systems that save time and keep your store running smoothly, even while you sleep.</p>
-            <ul><li>AI Chatbots &amp; Customer Support</li><li>AI Agent Development</li><li>Workflow &amp; Shopify Flow Automation</li><li>Email &amp; Marketing Automation</li><li>AI-Powered Product Research</li><li>Order &amp; Inventory Automation</li></ul>
-            <div class="svc-flip-btns">
-              <button class="svc-quote-btn" onclick="event.stopPropagation();openCWModal('AI Automations')">Get a Quote</button>
-              <button class="svc-back-btn" onclick="event.stopPropagation();flipBack(this)">Back</button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">SEO</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">SEO</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">SEO, SEM, AEO &amp; GEO strategy.</p>
+      </a>
 
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">GR</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">Graphics</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">Brand identity &amp; ad creatives.</p>
+      </a>
+
+      <a href="services.html" class="stat-card reveal" style="padding:24px 18px;text-align:left;text-decoration:none;display:block;">
+        <div style="width:32px;height:32px;background:var(--green-light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--green-dark);margin-bottom:12px;">AI</div>
+        <h3 style="font-size:16px;color:var(--text);margin-bottom:6px;">AI Automations</h3>
+        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;">Chatbots, workflows &amp; order automation.</p>
+      </a>
+
+    </div>
+
+    <div style="text-align:center;">
+      <a href="services.html" class="btn btn-primary" style="font-size:16px;padding:16px 36px;">See All Services →</a>
     </div>
   </div>
 </section>
 
-<!-- ===== PORTFOLIO (Flip Cards) ===== -->
-<section id="portfolio" style="padding:100px 0;background:var(--bg-alt);">
-  <div class="section-pad" style="max-width:1200px;margin:0 auto;padding:0 64px;">
-    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:52px;gap:24px;flex-wrap:wrap;">
-      <div style="display:flex;flex-direction:column;gap:12px;">
-        <div style="font-size:12px;font-weight:700;color:var(--green-dark);letter-spacing:2.5px;text-transform:uppercase;">Client Results</div>
-        <h2 style="font-size:44px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">Recent Projects</h2>
-      </div>
-      <p style="font-size:14px;color:var(--text-lighter);max-width:260px;line-height:1.6;text-align:right;padding-bottom:6px;">Hover any card to see the full project breakdown.</p>
+<!-- ===== CLOSING CTA ===== -->
+<section id="contact" style="padding:100px 0;background:var(--dark);">
+  <div style="max-width:760px;margin:0 auto;padding:0 64px;text-align:center;">
+    <div style="font-size:12px;font-weight:700;color:rgba(255,255,255,0.7);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:16px;">Get In Touch</div>
+    <h2 style="font-size:42px;line-height:1.15;color:#fff;letter-spacing:-0.8px;margin-bottom:16px;">Let's Build Something That Sells</h2>
+    <p style="font-size:16px;color:rgba(255,255,255,0.55);max-width:520px;margin:0 auto 32px;line-height:1.75;">Ready to launch, redesign, or scale your ecommerce store? I'll get back to you within 24 hours.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-primary" style="font-size:16px;padding:16px 36px;">Start a Project →</a>
+      <a href="portfolio.html" class="btn-outline" style="font-size:16px;padding:16px 36px;color:#fff;border-color:rgba(255,255,255,0.3);">See Our Work</a>
     </div>
-
-    <div class="projects-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;">
-
-      <!-- Card 1 -->
-      <div class="flip-card reveal">
-        <div class="flip-card-inner">
-          <div class="flip-card-front">
-            <div style="height:200px;overflow:hidden;"><img src="assets/marcus.jpg" alt="Marcus project screenshot" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="padding:22px 22px 18px;flex:1;display:flex;flex-direction:column;gap:10px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                <span style="font-family:'Space Grotesk',sans-serif;font-size:19px;color:var(--text);line-height:1.2;font-weight:600;">Marcus</span>
-                <span style="font-size:11px;font-weight:700;color:var(--green-dark);background:var(--green-light);padding:4px 10px;border-radius:20px;white-space:nowrap;letter-spacing:0.3px;flex-shrink:0;">Shopify</span>
-              </div>
-              <div style="font-size:11px;color:var(--text-lighter);text-transform:uppercase;letter-spacing:0.9px;font-weight:600;">Store Redesign</div>
-              <div style="font-size:13px;color:var(--text-muted);line-height:1.6;">Shopify store redesign focused on conversion and the overall customer experience.</div>
-              <div style="margin-top:auto;padding-top:10px;font-size:12px;color:var(--green-dark);font-weight:600;opacity:0.7;">Hover to see details →</div>
-            </div>
-          </div>
-          <div class="flip-card-back">
-            <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;">Shopify · Store Redesign</div>
-            <h3 style="font-size:24px;color:#fff;font-weight:700;line-height:1.2;">Marcus</h3>
-            <p style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.75;">Shopify store redesign focused on improving conversion and the overall customer shopping experience.</p>
-            <div style="display:flex;flex-direction:column;gap:10px;padding-top:4px;">
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);">
-                <span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Conversion-focused redesign
-              </div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);">
-                <span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Improved customer experience
-              </div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);">
-                <span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>$25K+ generated post-launch
-              </div>
-            </div>
-            <a href="contact.html" class="project-detail-link" style="margin-top:8px;">Start a similar project <span>→</span></a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 2 -->
-      <div class="flip-card reveal">
-        <div class="flip-card-inner">
-          <div class="flip-card-front">
-            <div style="height:200px;overflow:hidden;"><img src="assets/cherry.jpg" alt="Cherry project screenshot" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="padding:22px 22px 18px;flex:1;display:flex;flex-direction:column;gap:10px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                <span style="font-family:'Space Grotesk',sans-serif;font-size:19px;color:var(--text);line-height:1.2;font-weight:600;">Cherry</span>
-                <span style="font-size:11px;font-weight:700;color:var(--green-dark);background:var(--green-light);padding:4px 10px;border-radius:20px;white-space:nowrap;letter-spacing:0.3px;flex-shrink:0;">Shopify</span>
-              </div>
-              <div style="font-size:11px;color:var(--text-lighter);text-transform:uppercase;letter-spacing:0.9px;font-weight:600;">Social Media &amp; Ads</div>
-              <div style="font-size:13px;color:var(--text-muted);line-height:1.6;">Built out Facebook and Instagram pages and ran paid ad campaigns for this Shopify store.</div>
-              <div style="margin-top:auto;padding-top:10px;font-size:12px;color:var(--green-dark);font-weight:600;opacity:0.7;">Hover to see details →</div>
-            </div>
-          </div>
-          <div class="flip-card-back">
-            <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;">Shopify · Social Media &amp; Ads</div>
-            <h3 style="font-size:24px;color:#fff;font-weight:700;line-height:1.2;">Cherry</h3>
-            <p style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.75;">Built out Facebook and Instagram presence and managed paid ad campaigns to drive sales for this Shopify store.</p>
-            <div style="display:flex;flex-direction:column;gap:10px;padding-top:4px;">
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Facebook &amp; Instagram page setup</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Paid ad campaign management</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>$11.9K+ generated through ads</div>
-            </div>
-            <a href="contact.html" class="project-detail-link" style="margin-top:8px;">Start a similar project <span>→</span></a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 3 -->
-      <div class="flip-card reveal">
-        <div class="flip-card-inner">
-          <div class="flip-card-front">
-            <div style="height:200px;overflow:hidden;"><img src="assets/mbxgadget.jpg" alt="Mbxgadget project screenshot" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="padding:22px 22px 18px;flex:1;display:flex;flex-direction:column;gap:10px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                <span style="font-family:'Space Grotesk',sans-serif;font-size:19px;color:var(--text);line-height:1.2;font-weight:600;">Mbxgadget</span>
-                <span style="font-size:11px;font-weight:700;color:var(--green-dark);background:var(--green-light);padding:4px 10px;border-radius:20px;white-space:nowrap;letter-spacing:0.3px;flex-shrink:0;">Wix</span>
-              </div>
-              <div style="font-size:11px;color:var(--text-lighter);text-transform:uppercase;letter-spacing:0.9px;font-weight:600;">TikTok Shop Launch</div>
-              <div style="font-size:13px;color:var(--text-muted);line-height:1.6;">Set up and launched a TikTok Shop for this Wix-based gadget store.</div>
-              <div style="margin-top:auto;padding-top:10px;font-size:12px;color:var(--green-dark);font-weight:600;opacity:0.7;">Hover to see details →</div>
-            </div>
-          </div>
-          <div class="flip-card-back">
-            <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;">Wix · TikTok Shop</div>
-            <h3 style="font-size:24px;color:#fff;font-weight:700;line-height:1.2;">Mbxgadget</h3>
-            <p style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.75;">Wix store setup with a TikTok Shop integration to open up a new sales channel for this gadget brand.</p>
-            <div style="display:flex;flex-direction:column;gap:10px;padding-top:4px;">
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Wix store setup</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>TikTok Shop integration</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>$7.8K+ in sales generated</div>
-            </div>
-            <a href="contact.html" class="project-detail-link" style="margin-top:8px;">Start a similar project <span>→</span></a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 4 -->
-      <div class="flip-card reveal">
-        <div class="flip-card-inner">
-          <div class="flip-card-front">
-            <div style="height:200px;overflow:hidden;"><img src="assets/ellis.jpg" alt="Ellis project screenshot" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="padding:22px 22px 18px;flex:1;display:flex;flex-direction:column;gap:10px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                <span style="font-family:'Space Grotesk',sans-serif;font-size:19px;color:var(--text);line-height:1.2;font-weight:600;">Ellis</span>
-                <span style="font-size:11px;font-weight:700;color:var(--green-dark);background:var(--green-light);padding:4px 10px;border-radius:20px;white-space:nowrap;letter-spacing:0.3px;flex-shrink:0;">Shopify + Wix</span>
-              </div>
-              <div style="font-size:11px;color:var(--text-lighter);text-transform:uppercase;letter-spacing:0.9px;font-weight:600;">Store Development</div>
-              <div style="font-size:13px;color:var(--text-muted);line-height:1.6;">Shopify store development, later expanded with a Wix integration.</div>
-              <div style="margin-top:auto;padding-top:10px;font-size:12px;color:var(--green-dark);font-weight:600;opacity:0.7;">Hover to see details →</div>
-            </div>
-          </div>
-          <div class="flip-card-back">
-            <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;">Shopify + Wix · Development</div>
-            <h3 style="font-size:24px;color:#fff;font-weight:700;line-height:1.2;">Ellis</h3>
-            <p style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.75;">Shopify store built from the ground up, with a Wix integration added later to extend the project's reach.</p>
-            <div style="display:flex;flex-direction:column;gap:10px;padding-top:4px;">
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Shopify store development</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Wix integration added later</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Development only, no paid marketing</div>
-            </div>
-            <a href="contact.html" class="project-detail-link" style="margin-top:8px;">Start a similar project <span>→</span></a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 5 -->
-      <div class="flip-card reveal">
-        <div class="flip-card-inner">
-          <div class="flip-card-front">
-            <div style="height:200px;overflow:hidden;background:repeating-linear-gradient(135deg,#D8C8E8 0px,#D8C8E8 14px,#EAE0F5 14px,#EAE0F5 28px);"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Platform Migration" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'"></div>
-            <div style="padding:22px 22px 18px;flex:1;display:flex;flex-direction:column;gap:10px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                <span style="font-family:'Space Grotesk',sans-serif;font-size:19px;color:var(--text);line-height:1.2;font-weight:600;">Platform Migration</span>
-                <span style="font-size:11px;font-weight:700;color:var(--green-dark);background:var(--green-light);padding:4px 10px;border-radius:20px;white-space:nowrap;letter-spacing:0.3px;flex-shrink:0;">Migration</span>
-              </div>
-              <div style="font-size:11px;color:var(--text-lighter);text-transform:uppercase;letter-spacing:0.9px;font-weight:600;">Service Spotlight</div>
-              <div style="font-size:13px;color:var(--text-muted);line-height:1.6;">Seamless platform migrations that preserve products, data, and SEO rankings.</div>
-              <div style="margin-top:auto;padding-top:10px;font-size:12px;color:var(--green-dark);font-weight:600;opacity:0.7;">Hover to see details →</div>
-            </div>
-          </div>
-          <div class="flip-card-back">
-            <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;">Migration · Service Spotlight</div>
-            <h3 style="font-size:24px;color:#fff;font-weight:700;line-height:1.2;">Platform Migration</h3>
-            <p style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.75;">Smooth platform migrations that preserve your products, customer data, and SEO rankings, with zero downtime.</p>
-            <div style="display:flex;flex-direction:column;gap:10px;padding-top:4px;">
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Zero-downtime migration</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Product &amp; data preservation</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>SEO redirect mapping</div>
-            </div>
-            <a href="contact.html" class="project-detail-link" style="margin-top:8px;">Start a similar project <span>→</span></a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 6 -->
-      <div class="flip-card reveal">
-        <div class="flip-card-inner">
-          <div class="flip-card-front">
-            <div style="height:200px;overflow:hidden;background:repeating-linear-gradient(135deg,#C8E8D8 0px,#C8E8D8 14px,#E0F5EA 14px,#E0F5EA 28px);"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="SEO Optimization" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'"></div>
-            <div style="padding:22px 22px 18px;flex:1;display:flex;flex-direction:column;gap:10px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                <span style="font-family:'Space Grotesk',sans-serif;font-size:19px;color:var(--text);line-height:1.2;font-weight:600;">SEO Optimization</span>
-                <span style="font-size:11px;font-weight:700;color:var(--green-dark);background:var(--green-light);padding:4px 10px;border-radius:20px;white-space:nowrap;letter-spacing:0.3px;flex-shrink:0;">SEO</span>
-              </div>
-              <div style="font-size:11px;color:var(--text-lighter);text-transform:uppercase;letter-spacing:0.9px;font-weight:600;">Service Spotlight</div>
-              <div style="font-size:13px;color:var(--text-muted);line-height:1.6;">On-page and technical SEO that gets your store found on Google.</div>
-              <div style="margin-top:auto;padding-top:10px;font-size:12px;color:var(--green-dark);font-weight:600;opacity:0.7;">Hover to see details →</div>
-            </div>
-          </div>
-          <div class="flip-card-back">
-            <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;">SEO · Service Spotlight</div>
-            <h3 style="font-size:24px;color:#fff;font-weight:700;line-height:1.2;">SEO Optimization</h3>
-            <p style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.75;">On-page and technical SEO work that gets your store found on Google and keeps it ranking above the competition.</p>
-            <div style="display:flex;flex-direction:column;gap:10px;padding-top:4px;">
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Technical SEO audits</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>On-page optimization</div>
-              <div style="display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.5);"><span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Keyword &amp; content strategy</div>
-            </div>
-            <a href="contact.html" class="project-detail-link" style="margin-top:8px;">Start a similar project <span>→</span></a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== PROCESS ===== -->
-<section id="process" style="padding:100px 0;background:var(--bg);">
-  <div class="section-pad" style="max-width:1200px;margin:0 auto;padding:0 64px;">
-    <div style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:64px;">
-      <div style="font-size:12px;font-weight:700;color:var(--green-dark);letter-spacing:2.5px;text-transform:uppercase;">Our Process</div>
-      <h2 style="font-size:44px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">A Clear Process For <span style="color:var(--green);">Predictable Results</span></h2>
-    </div>
-
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;">
-
-      <div style="text-align:center;position:relative;">
-        <div style="width:56px;height:56px;border-radius:14px;background:var(--green-light);color:var(--green-dark);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;">01</div>
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:8px;">Discover</h3>
-        <p style="font-size:14px;color:var(--text-muted);line-height:1.6;">We understand your goals, market and customers.</p>
-      </div>
-
-      <div style="text-align:center;position:relative;">
-        <div style="width:56px;height:56px;border-radius:14px;background:var(--green-light);color:var(--green-dark);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;">02</div>
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:8px;">Strategize</h3>
-        <p style="font-size:14px;color:var(--text-muted);line-height:1.6;">We create a tailored plan built for your success.</p>
-      </div>
-
-      <div style="text-align:center;position:relative;">
-        <div style="width:56px;height:56px;border-radius:14px;background:var(--green-light);color:var(--green-dark);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;">03</div>
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:8px;">Build</h3>
-        <p style="font-size:14px;color:var(--text-muted);line-height:1.6;">We design, develop and set everything up.</p>
-      </div>
-
-      <div style="text-align:center;position:relative;">
-        <div style="width:56px;height:56px;border-radius:14px;background:var(--green-light);color:var(--green-dark);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;">04</div>
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:8px;">Optimize</h3>
-        <p style="font-size:14px;color:var(--text-muted);line-height:1.6;">We continuously improve for higher results.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== NUMBERS / IMPACT ===== -->
-<section id="impact" style="padding:100px 0;background:var(--bg-alt);">
-  <div class="section-pad" style="max-width:1200px;margin:0 auto;padding:0 64px;">
-    <div class="reveal" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:56px;">
-      <div style="font-size:12px;font-weight:700;color:var(--green-dark);letter-spacing:2.5px;text-transform:uppercase;">Our Impact</div>
-      <h2 style="font-size:44px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">Numbers That Speak For Themselves</h2>
-      <p style="font-size:16px;color:var(--text-muted);max-width:540px;line-height:1.75;">We focus on results that matter — more traffic, more conversions, and more sales.</p>
-    </div>
-
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;">
-      <div class="stat-card reveal" style="padding:32px 16px;">
-        <div style="font-family:'Space Grotesk',sans-serif;font-size:38px;font-weight:700;color:var(--green-dark);"><span data-count-to="3.2" data-decimals="1" data-suffix="k+">0.0k+</span></div>
-        <div style="font-size:13px;color:var(--text-muted);margin-top:6px;font-weight:600;">Projects Delivered</div>
-      </div>
-      <div class="stat-card reveal" style="padding:32px 16px;">
-        <div style="font-family:'Space Grotesk',sans-serif;font-size:38px;font-weight:700;color:var(--green-dark);"><span data-count-to="1.3" data-decimals="1" data-suffix="k+">0.0k+</span></div>
-        <div style="font-size:13px;color:var(--text-muted);margin-top:6px;font-weight:600;">Happy Clients</div>
-      </div>
-      <div class="stat-card reveal" style="padding:32px 16px;">
-        <div style="font-family:'Space Grotesk',sans-serif;font-size:38px;font-weight:700;color:var(--green-dark);"><span data-count-to="10" data-suffix="+">0+</span></div>
-        <div style="font-size:13px;color:var(--text-muted);margin-top:6px;font-weight:600;">Awards Won</div>
-      </div>
-      <div class="stat-card reveal" style="padding:32px 16px;">
-        <div style="font-family:'Space Grotesk',sans-serif;font-size:38px;font-weight:700;color:var(--green-dark);"><span data-count-to="100" data-suffix="%">0%</span></div>
-        <div style="font-size:13px;color:var(--text-muted);margin-top:6px;font-weight:600;">Client Satisfaction</div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- ===== ABOUT (Home) ===== -->
-<section id="about" style="padding:100px 0;background:var(--bg);">
-  <div style="max-width:1200px;margin:0 auto;padding:0 64px;" class="section-pad">
-
-    <div class="about-home-grid">
-
-      <!-- Left: Bio text -->
-      <div style="display:flex;flex-direction:column;gap:26px;">
-        <div style="font-size:12px;font-weight:700;color:var(--green-dark);letter-spacing:2.5px;text-transform:uppercase;">About Me</div>
-        <h2 style="font-size:42px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">The specialist behind CrystalWeb</h2>
-        <p style="font-size:16px;color:var(--text-muted);line-height:1.85;">I'm Habeeb, founder of CrystalWeb — a full-service digital agency that builds online stores and growth systems that <em>actually sell</em>. From websites and ecommerce to marketing, SEO and AI automation, I help brands launch, grow, and scale their online presence from the ground up.</p>
-        <p style="font-size:16px;color:var(--text-muted);line-height:1.85;">Whether you're launching your first store, rebuilding a slow one, or need a full SEO and Google Business setup, I handle it end to end, with obsessive attention to detail and a focus on conversion.</p>
-        <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:6px;">
-          <a href="contact.html" class="btn btn-primary" style="padding:14px 28px;font-size:15px;">Work With Me</a>
-          <a href="https://www.fiverr.com/charlesmic151" target="_blank" rel="noopener" class="btn-contact-alt">
-            <svg width="14" height="14" viewBox="0 0 36 36" fill="currentColor"><path d="M22.1 3.6c0-2 1.6-3.6 3.6-3.6s3.6 1.6 3.6 3.6-1.6 3.6-3.6 3.6-3.6-1.6-3.6-3.6zM36 15.3h-6.6v20.4h-6.3V15.3H19V9.6h4.1V8.1C23.1 3.2 25.8 0 31 0c1.7 0 3.3.2 5 .7v5.8c-1-.3-2-.4-2.8-.4-2.2 0-3 1.2-3 3.4v.1H36v5.7z"/></svg>
-            Hire on Fiverr
-          </a>
-        </div>
-      </div>
-
-      <!-- Right: Lottery animation -->
-      <div class="lottery-wrap">
-        <div class="lottery-eyebrow">I specialize in</div>
-        <div class="lottery-window">
-          <div class="lottery-reel" id="lottery-reel">
-            <div class="lottery-item">Shopify Store Design</div>
-            <div class="lottery-item">WordPress / WooCommerce</div>
-            <div class="lottery-item">Wix Storefront Design</div>
-            <div class="lottery-item">Shopify + Webflow</div>
-            <div class="lottery-item">SEO Optimization</div>
-            <div class="lottery-item">Website Migration</div>
-            <div class="lottery-item">Product Research</div>
-            <div class="lottery-item">Google My Business</div>
-          </div>
-        </div>
-        <div class="lottery-dots" id="lottery-dots">
-          <div class="lottery-dot ld-active"></div>
-          <div class="lottery-dot"></div>
-          <div class="lottery-dot"></div>
-          <div class="lottery-dot"></div>
-          <div class="lottery-dot"></div>
-          <div class="lottery-dot"></div>
-          <div class="lottery-dot"></div>
-          <div class="lottery-dot"></div>
-        </div>
-        <div class="lottery-grid-mini">
-          <div class="lottery-mini-box">
-            <div class="lottery-mini-num">1.3k+</div>
-            <div class="lottery-mini-lbl">Happy Clients</div>
-          </div>
-          <div class="lottery-mini-box">
-            <div class="lottery-mini-num">3.2k+</div>
-            <div class="lottery-mini-lbl">Projects Done</div>
-          </div>
-          <div class="lottery-mini-box">
-            <div class="lottery-mini-num">5+</div>
-            <div class="lottery-mini-lbl">Platforms</div>
-          </div>
-          <div class="lottery-mini-box">
-            <div class="lottery-mini-num">100%</div>
-            <div class="lottery-mini-lbl">Satisfaction</div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-
-  </div>
-</section>
-
-<!-- ===== TEAM ===== -->
-<section id="team" style="padding:100px 0;background:var(--bg-alt);">
-  <div class="section-pad" style="max-width:1200px;margin:0 auto;padding:0 64px;">
-    <div class="reveal" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:56px;">
-      <div style="font-size:12px;font-weight:700;color:var(--green-dark);letter-spacing:2.5px;text-transform:uppercase;">The Team</div>
-      <h2 style="font-size:44px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">Meet The People Behind <span style="color:var(--green);">CrystalWeb</span></h2>
-      <p style="font-size:16px;color:var(--text-muted);max-width:560px;line-height:1.75;">A small, specialized team — each director focused on one thing, so every part of your project gets real expertise.</p>
-    </div>
-
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;">
-
-      <div class="stat-card reveal" style="padding:32px 20px;text-align:center;">
-        <img src="assets/team-blessing.jpg" alt="Blessing - Marketing Director" style="width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:center top;margin:0 auto 18px;display:block;border:3px solid var(--green-light);">
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:4px;">Blessing</h3>
-        <div style="font-size:12px;font-weight:600;color:var(--green-dark);letter-spacing:0.5px;text-transform:uppercase;">Marketing Director</div>
-      </div>
-
-      <div class="stat-card reveal" style="padding:32px 20px;text-align:center;">
-        <img src="assets/team-roland.jpg" alt="Roland - Ecommerce Director" style="width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:center top;margin:0 auto 18px;display:block;border:3px solid var(--green-light);">
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:4px;">Roland</h3>
-        <div style="font-size:12px;font-weight:600;color:var(--green-dark);letter-spacing:0.5px;text-transform:uppercase;">Ecommerce Director</div>
-      </div>
-
-      <div class="stat-card reveal" style="padding:32px 20px;text-align:center;">
-        <img src="assets/team-timmy.jpg" alt="Timmy - Website Director" style="width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:center top;margin:0 auto 18px;display:block;border:3px solid var(--green-light);">
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:4px;">Timmy</h3>
-        <div style="font-size:12px;font-weight:600;color:var(--green-dark);letter-spacing:0.5px;text-transform:uppercase;">Website Director</div>
-      </div>
-
-      <div class="stat-card reveal" style="padding:32px 20px;text-align:center;">
-        <img src="assets/team-maryjane.jpg" alt="Maryjane - Graphics Director" style="width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:center top;margin:0 auto 18px;display:block;border:3px solid var(--green-light);">
-        <h3 style="font-size:18px;color:var(--text);margin-bottom:4px;">Maryjane</h3>
-        <div style="font-size:12px;font-weight:600;color:var(--green-dark);letter-spacing:0.5px;text-transform:uppercase;">Graphics Director</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== TESTIMONIALS ===== -->
-<section id="testimonials" style="padding:100px 0;background:var(--bg);">
-  <div class="section-pad" style="max-width:1200px;margin:0 auto;padding:0 64px;">
-    <div class="reveal" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:56px;">
-      <div style="font-size:12px;font-weight:700;color:var(--green-dark);letter-spacing:2.5px;text-transform:uppercase;">Testimonials</div>
-      <h2 style="font-size:44px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">What Clients Say</h2>
-    </div>
-
-    <div class="testimonial-slider" style="max-width:720px;margin:0 auto;overflow:hidden;position:relative;">
-      <div id="testimonial-track" style="display:flex;transition:transform 0.6s cubic-bezier(0.4,0.2,0.2,1);">
-
-        <div class="testimonial-card reveal" style="flex:0 0 100%;">
-          <div style="color:var(--green);font-size:18px;letter-spacing:3px;">★★★★★</div>
-          <p style="font-size:16px;color:var(--text-muted);line-height:1.85;font-style:italic;">"Habeeb provided exceptional Shopify management and development services throughout my project. He handled store optimization, technical improvements, troubleshooting, and overall store management with professionalism and expertise. His proactive approach, attention to detail, and ability to identify opportunities for improvement helped enhance both the performance and user experience of my store. Communication was excellent, deadlines were met, and he consistently went above and beyond expectations. I highly recommend Habeeb to anyone looking for a reliable Shopify expert who is genuinely committed to helping their business grow and succeed."</p>
-          <div style="display:flex;align-items:center;gap:14px;padding-top:16px;border-top:1px solid var(--green-border);margin-top:16px;">
-            <div style="width:44px;height:44px;border-radius:50%;background:var(--green-light);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:18px;color:var(--green-dark);font-weight:700;flex-shrink:0;">U</div>
-            <div>
-              <div style="font-size:14px;font-weight:600;color:var(--text);">Verified Client</div>
-              <div style="font-size:13px;color:var(--text-lighter);">Upwork</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal" style="flex:0 0 100%;">
-          <div style="color:var(--green);font-size:18px;letter-spacing:3px;">★★★★★</div>
-          <p style="font-size:16px;color:var(--text-muted);line-height:1.85;font-style:italic;">"Professional and efficient in his work, he's solution oriented. Would recommend him to any ecommerce business from development to marketing and management, he's capable. I love his work."</p>
-          <div style="display:flex;align-items:center;gap:14px;padding-top:16px;border-top:1px solid var(--green-border);margin-top:16px;">
-            <div style="width:44px;height:44px;border-radius:50%;background:var(--green-light);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:18px;color:var(--green-dark);font-weight:700;flex-shrink:0;">U</div>
-            <div>
-              <div style="font-size:14px;font-weight:600;color:var(--text);">Verified Client</div>
-              <div style="font-size:13px;color:var(--text-lighter);">Upwork</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal" style="flex:0 0 100%;">
-          <div style="color:var(--green);font-size:18px;letter-spacing:3px;">★★★★★</div>
-          <p style="font-size:16px;color:var(--text-muted);line-height:1.85;font-style:italic;">"Habeeb did an excellent job managing and developing my Shopify store. He handled everything from technical setup to ongoing management, ensuring the store runs smoothly and efficiently. His expertise in store development, optimization, and problem-solving helped improve performance and user experience. Highly professional, proactive, and reliable, he's a great partner for my Shopify project."</p>
-          <div style="display:flex;align-items:center;gap:14px;padding-top:16px;border-top:1px solid var(--green-border);margin-top:16px;">
-            <div style="width:44px;height:44px;border-radius:50%;background:var(--green-light);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:18px;color:var(--green-dark);font-weight:700;flex-shrink:0;">U</div>
-            <div>
-              <div style="font-size:14px;font-weight:600;color:var(--text);">Verified Client</div>
-              <div style="font-size:13px;color:var(--text-lighter);">Upwork</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <div id="testimonial-dots" style="display:flex;justify-content:center;gap:10px;margin-top:28px;">
-      <div class="t-dot" data-i="0" style="width:9px;height:9px;border-radius:50%;background:var(--green-border);cursor:pointer;transition:background 0.2s,transform 0.2s;"></div>
-      <div class="t-dot" data-i="1" style="width:9px;height:9px;border-radius:50%;background:var(--green-border);cursor:pointer;transition:background 0.2s,transform 0.2s;"></div>
-      <div class="t-dot" data-i="2" style="width:9px;height:9px;border-radius:50%;background:var(--green-border);cursor:pointer;transition:background 0.2s,transform 0.2s;"></div>
-    </div>
-
-  </div>
-</section>
-
-<script>
-  (function() {
-    var track = document.getElementById('testimonial-track');
-    if (!track) return;
-    var slides = track.children;
-    var total = slides.length;
-    var dots = document.querySelectorAll('#testimonial-dots .t-dot');
-    var current = 0;
-    var timer;
-
-    function goTo(i) {
-      current = i;
-      track.style.transform = 'translateX(-' + (i * 100) + '%)';
-      dots.forEach(function(d, idx) {
-        d.style.background = (idx === i) ? 'var(--green)' : 'var(--green-border)';
-        d.style.transform = (idx === i) ? 'scale(1.25)' : 'scale(1)';
-      });
-    }
-
-    function next() {
-      goTo((current + 1) % total);
-    }
-
-    function startAuto() {
-      timer = setInterval(next, 6000);
-    }
-
-    dots.forEach(function(dot) {
-      dot.addEventListener('click', function() {
-        clearInterval(timer);
-        goTo(parseInt(this.dataset.i, 10));
-        startAuto();
-      });
-    });
-
-    goTo(0);
-    startAuto();
-  })();
-</script>
-
-<!-- ===== SPECIAL OFFER ===== -->
-<section style="padding:56px 0;background:linear-gradient(135deg,var(--green) 0%,var(--green-dark) 100%);">
-  <div style="max-width:900px;margin:0 auto;padding:0 64px;display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;text-align:center;">
-    <div>
-      <div style="font-size:12px;font-weight:700;color:rgba(255,255,255,0.85);letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;">Limited-Time Offer</div>
-      <!-- EDIT ME: replace with your real current offer -->
-      <h3 style="font-size:24px;color:#fff;letter-spacing:-0.3px;">Pay your deposit today and get 10% off your final invoice.</h3>
-    </div>
-    <a href="contact.html#pay" style="flex-shrink:0;background:#fff;color:var(--green-dark);padding:14px 30px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;">Get Started With Your Payment →</a>
-  </div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<section id="contact" style="padding:100px 0;background:var(--bg);">
-  <div class="contact-grid section-pad" style="max-width:1200px;margin:0 auto;padding:0 64px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
-
-    <div style="display:flex;flex-direction:column;gap:28px;">
-      <div style="font-size:12px;font-weight:700;color:var(--green);letter-spacing:2.5px;text-transform:uppercase;">Get in Touch</div>
-      <h2 style="font-size:44px;line-height:1.15;color:var(--text);letter-spacing:-0.8px;">Let's Build Something That Sells</h2>
-      <p style="font-size:16px;color:var(--text-muted);line-height:1.85;">Ready to launch, redesign, or scale your ecommerce store? Fill in the form and I'll get back to you within 24 hours.</p>
-
-      <div style="display:flex;flex-direction:column;gap:14px;margin-top:4px;">
-        <div style="display:flex;align-items:center;gap:14px;">
-          <div style="width:40px;height:40px;background:rgba(229,57,53,0.12);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:17px;">✉</div>
-          <span style="font-size:15px;color:var(--text);">crystalnation15@gmail.com</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:14px;">
-          <div style="width:40px;height:40px;background:rgba(229,57,53,0.12);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:17px;">⏱</div>
-          <span style="font-size:15px;color:var(--text);">Response within 24 hours</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:14px;">
-          <div style="width:40px;height:40px;background:rgba(229,57,53,0.12);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="#C62828"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-          </div>
-          <a href="https://wa.me/2349162313251" target="_blank" rel="noopener" style="font-size:15px;color:var(--text);text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#E53935'" onmouseout="this.style.color='#171717'">Chat on WhatsApp</a>
-        </div>
-      </div>
-
-      <div style="padding:20px 24px;background:rgba(229,57,53,0.08);border-radius:12px;border:1px solid rgba(229,57,53,0.18);margin-top:4px;">
-        <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px;">Platforms I Work With</div>
-        <div style="font-size:14px;color:var(--text-muted);line-height:1.9;">Shopify · WordPress · Wix · Webflow · WooCommerce</div>
-      </div>
-
-      <!-- Social links in contact section -->
-      <div>
-        <div style="font-size:11px;font-weight:700;color:var(--text-lighter);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px;">Follow Me</div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a href="https://www.instagram.com/mendamyth" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/share/18xt19XSRM/" target="_blank" rel="noopener" class="social-icon" aria-label="Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          </a>
-          <a href="https://twitter.com/officialHB31" target="_blank" rel="noopener" class="social-icon" aria-label="X / Twitter">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/habeeb-falade-985258202" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="https://www.fiverr.com/charlesmic151" target="_blank" rel="noopener" class="social-icon" aria-label="Fiverr" style="background:rgba(29,191,115,0.12);">
-            <svg width="16" height="16" viewBox="0 0 36 36" fill="currentColor"><path d="M22.1 3.6c0-2 1.6-3.6 3.6-3.6s3.6 1.6 3.6 3.6-1.6 3.6-3.6 3.6-3.6-1.6-3.6-3.6zM36 15.3h-6.6v20.4h-6.3V15.3H19V9.6h4.1V8.1C23.1 3.2 25.8 0 31 0c1.7 0 3.3.2 5 .7v5.8c-1-.3-2-.4-2.8-.4-2.2 0-3 1.2-3 3.4v.1H36v5.7z"/></svg>
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Contact Form -->
-    <div>
-      <form id="contact-form" style="display:flex;flex-direction:column;gap:18px;">
-        <div class="name-row" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
-          <div style="display:flex;flex-direction:column;gap:8px;">
-            <label style="font-size:11px;font-weight:700;color:var(--text-lighter);letter-spacing:0.8px;text-transform:uppercase;">Full Name</label>
-            <input type="text" name="name" required placeholder="Your name" class="form-input">
-          </div>
-          <div style="display:flex;flex-direction:column;gap:8px;">
-            <label style="font-size:11px;font-weight:700;color:var(--text-lighter);letter-spacing:0.8px;text-transform:uppercase;">Email</label>
-            <input type="email" name="email" required placeholder="your@email.com" class="form-input">
-          </div>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:8px;">
-          <label style="font-size:11px;font-weight:700;color:var(--text-lighter);letter-spacing:0.8px;text-transform:uppercase;">Service Needed</label>
-          <select name="service" required class="form-select">
-            <option value="">Select a service…</option>
-            <option value="website">Website</option>
-            <option value="ecommerce">Ecommerce</option>
-            <option value="marketing">Digital Marketing</option>
-            <option value="google">Google Service</option>
-            <option value="ads">Paid Ads</option>
-            <option value="seo">SEO</option>
-            <option value="graphics">Graphics</option>
-            <option value="ai">AI Automations</option>
-          </select>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:8px;">
-          <label style="font-size:11px;font-weight:700;color:var(--text-lighter);letter-spacing:0.8px;text-transform:uppercase;">Message</label>
-          <textarea required name="message" rows="5" placeholder="Tell me about your project…" class="form-input" style="resize:vertical;"></textarea>
-        </div>
-        <button type="submit" class="btn-submit">Send Message</button>
-      </form>
-
-      <div id="form-success" style="display:none;background:rgba(229,57,53,0.08);border:1px solid rgba(229,57,53,0.2);border-radius:16px;padding:56px 40px;text-align:center;flex-direction:column;align-items:center;gap:18px;">
-        <div style="width:68px;height:68px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff;font-weight:700;margin:0 auto;">✓</div>
-        <h3 style="font-size:28px;color:var(--text);line-height:1.3;margin-top:8px;">Message Received!</h3>
-        <p style="font-size:15px;color:var(--text-muted);line-height:1.75;max-width:300px;margin:0 auto;">Thanks for reaching out. I'll be in touch within 24 hours to discuss your project.</p>
-      </div>
-    </div>
-
   </div>
 </section>
 
@@ -1951,43 +1240,6 @@
     }
   })();
 
-  /* ===== LOTTERY SLOT MACHINE ===== */
-  (function() {
-    var reel = document.getElementById('lottery-reel');
-    var dotsEl = document.getElementById('lottery-dots');
-    if (!reel) return;
-    var items = reel.querySelectorAll('.lottery-item');
-    var total = items.length;
-    var current = 0;
-    var itemH = 76;
-
-    function updateDots(idx) {
-      if (!dotsEl) return;
-      var dots = dotsEl.querySelectorAll('.lottery-dot');
-      dots.forEach(function(d, i) {
-        d.classList.toggle('ld-active', i === idx);
-      });
-    }
-
-    setInterval(function() {
-      current++;
-      if (current >= total) {
-        reel.style.transition = 'none';
-        reel.style.transform = 'translateY(0)';
-        current = 0;
-        updateDots(0);
-        setTimeout(function() {
-          reel.style.transition = 'transform 0.6s cubic-bezier(0.68,-0.3,0.27,1.35)';
-          current = 1;
-          reel.style.transform = 'translateY(-' + (current * itemH) + 'px)';
-          updateDots(1);
-        }, 60);
-      } else {
-        reel.style.transform = 'translateY(-' + (current * itemH) + 'px)';
-        updateDots(current);
-      }
-    }, 2200);
-  })();
 
   /* ===== COUNT-UP ANIMATION ===== */
   window.addEventListener('load', function() {
@@ -2062,7 +1314,6 @@
     </form>
   </div>
 </div>
-<script src="assets/svc-flip.js"></script>
 
 <!-- MOBILE BOTTOM NAV -->
 <nav class="mob-btm">
