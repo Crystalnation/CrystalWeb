@@ -1,13 +1,7 @@
-// CrystalWeb service worker — caches core pages/assets for offline + fast repeat visits.
-const CACHE_NAME = 'crystalweb-v1';
+// CrystalWeb service worker — caches static assets for fast repeat visits,
+// but always prefers fresh HTML so page edits show up immediately.
+const CACHE_NAME = 'crystalweb-v2';
 const CORE_ASSETS = [
-  '/',
-  '/index.html',
-  '/about.html',
-  '/services.html',
-  '/portfolio.html',
-  '/reviews.html',
-  '/contact.html',
   '/assets/logo.svg',
   '/assets/theme.css',
   '/assets/svc-flip.css',
@@ -43,6 +37,30 @@ self.addEventListener('fetch', function (event) {
   var url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return; // don't intercept third-party requests
 
+  var isNavigation = event.request.mode === 'navigate' ||
+    (event.request.headers.get('accept') || '').indexOf('text/html') !== -1;
+
+  if (isNavigation) {
+    // Network-first for pages: always show the latest content when online,
+    // only fall back to a cached copy if the network request fails (offline).
+    event.respondWith(
+      fetch(event.request).then(function (response) {
+        if (response && response.ok) {
+          var copy = response.clone();
+          caches.open(CACHE_NAME).then(function (cache) { cache.put(event.request, copy); });
+        }
+        return response;
+      }).catch(function () {
+        return caches.match(event.request).then(function (cached) {
+          return cached || caches.match('/index.html');
+        });
+      })
+    );
+    return;
+  }
+
+  // Cache-first (with background refresh) for static assets — safe since
+  // they're versioned via ?v= query strings when they change.
   event.respondWith(
     caches.match(event.request).then(function (cached) {
       var networkFetch = fetch(event.request)
@@ -54,7 +72,7 @@ self.addEventListener('fetch', function (event) {
           return response;
         })
         .catch(function () {
-          return cached || caches.match('/index.html');
+          return cached;
         });
       return cached || networkFetch;
     })
