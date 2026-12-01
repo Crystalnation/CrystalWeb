@@ -1260,53 +1260,6 @@
   function closeMobMenu(){document.getElementById('mob-menu').classList.remove('open');document.getElementById('hamburger').classList.remove('open');document.body.style.overflow='';}
 </script>
 
-<div class="cw-modal-overlay" id="cwModal" onclick="if(event.target===this)closeCWModal()">
-  <div class="cw-modal">
-    <button class="cw-modal-close" onclick="closeCWModal()" aria-label="Close">&#x2715;</button>
-    <div class="cw-modal-badge" id="cwModalBadge">Service</div>
-    <h2 class="cw-modal-title">Let's Get Started</h2>
-    <p class="cw-modal-sub">Choose how you'd like to reach out — I'll reply within 24 hours.</p>
-    <div class="cw-contact-grid">
-      <a href="https://wa.me/2349162313251" target="_blank" rel="noopener" class="cw-contact-btn wa">
-        <svg viewBox="0 0 24 24" fill="#25D366"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.51 3.57 1.39 5.04L2 22l4.96-1.39C8.27 21.48 10.1 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.07 14.39c-.25.69-1.25 1.27-1.97 1.45-.53.12-1.21.21-3.52-.75-2.96-1.23-4.87-4.25-5.01-4.45-.14-.2-1.13-1.5-1.13-2.86 0-1.36.72-2.02 1.01-2.32.27-.28.59-.35.79-.35h.57c.2 0 .45.01.66.5.22.49.76 1.87.84 2.01.08.14.14.32.03.51-.11.19-.17.31-.34.49-.17.18-.35.41-.5.56-.17.17-.34.35-.15.69.2.33.86 1.43 1.85 2.32 1.27 1.13 2.34 1.48 2.68 1.64.34.16.53.14.72-.08l.49-.68c.21-.3.42-.24.71-.14l1.97.93c.2.08.43.18.46.32.03.14.03.82-.22 1.52z"/></svg>
-        WhatsApp
-      </a>
-      <a href="https://www.upwork.com/freelancers/~01a833a942fd00ba0b" target="_blank" rel="noopener" class="cw-contact-btn up">
-        <svg viewBox="0 0 24 24" fill="#14a800"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H8.028v7.112c-.002 1.406-1.141 2.546-2.547 2.546-1.405 0-2.543-1.14-2.543-2.546V3.492H.936v7.107c0 2.914 2.37 5.303 5.292 5.303 2.92 0 5.289-2.389 5.289-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.551l1.213-5.71c1.063.679 2.285 1.109 3.479 1.109 3.29 0 5.963-2.672 5.963-5.963 0-3.291-2.673-5.983-5.963-5.983z"/></svg>
-        Upwork
-      </a>
-      <a href="https://www.fiverr.com/charlesmic151" target="_blank" rel="noopener" class="cw-contact-btn fv">
-        <svg viewBox="0 0 24 24" fill="#1dbf73"><path d="M23.004 9.5h-2.5V7c0-1.381 1.119-2.5 2.5-2.5V2c-2.757 0-5 2.243-5 5v2.5h-2.5V12h2.5V22h2.5V12h2.5V9.5zM9 12v10H6.5V12H4V9.5h2.5V8c0-2.757 2.243-5 5-5v2.5c-1.381 0-2.5 1.119-2.5 2.5v1.5H12V12H9z"/></svg>
-        Fiverr
-      </a>
-      <a href="mailto:crystalnation15@gmail.com" class="cw-contact-btn gm">
-        <svg viewBox="0 0 24 24" fill="#ea4335"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.908 1.528-1.147C21.69 2.28 24 3.434 24 5.457z"/></svg>
-        Gmail
-      </a>
-    </div>
-    <div class="cw-divider"><span>or send a message</span></div>
-    <form class="cw-form" onsubmit="cwFormSubmit(event)">
-      <div class="cw-form-row">
-        <input class="cw-input" type="text" name="name" placeholder="Your name" required>
-        <input class="cw-input" type="email" name="email" placeholder="Email address" required>
-      </div>
-      <input class="cw-input" type="text" id="cwServiceField" name="service" readonly style="background:var(--green-light);color:var(--green-dark);font-weight:600;cursor:default;">
-      <select class="cw-input" name="budget" required>
-        <option value="">Select your budget range</option>
-        <option>Under $300</option>
-        <option>$300 to $600</option>
-        <option>$600 to $1,200</option>
-        <option>$1,200 to $3,000</option>
-        <option>$3,000 to $5,000</option>
-        <option>$5,000 to $10,000</option>
-        <option>$10,000</option>
-      </select>
-      <textarea class="cw-input" name="message" rows="4" placeholder="Tell me about your project..." style="resize:vertical;"></textarea>
-      <button type="submit" class="cw-submit">Send Message</button>
-    </form>
-  </div>
-</div>
-
 <!-- MOBILE BOTTOM NAV -->
 <nav class="mob-btm">
   <a href="index.html" class="mob-btm-a act"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>Home</a>
