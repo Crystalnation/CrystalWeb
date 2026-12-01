@@ -40,4 +40,5 @@ CrystalWeb takes on both fixed-scope projects and ongoing retainers. Projects ty
 - [Services](https://crystalweb.tech/services.html): full breakdown of all 8 service categories
 - [Portfolio](https://crystalweb.tech/portfolio.html): case studies and past projects
 - [Reviews](https://crystalweb.tech/reviews.html): client testimonials from Upwork and direct clients
-- [Contact](https://crystalweb.tech/contact.html): contact form, FAQ, and deposit/payment options
+- [Contact](https://crystalweb.tech/contact.html): contact form and FAQ
+- [Hire Now](https://crystalweb.tech/hire-now.html): hire directly on Fiverr/Upwork, or reserve a project slot with a deposit (card, bank transfer, USSD, PayPal, or USDC)
